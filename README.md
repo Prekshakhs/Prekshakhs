@@ -62,7 +62,6 @@ A tourism platform for Chikkamagaluru: stays, guides, experiences, food and tran
 | **[Web Designs](https://github.com/Prekshakhs/web-Designes)** | Local business directory prototype with 40 generated sites and filterable categories | React · Python · HTML/CSS | [Open](https://web-designes.vercel.app) |
 | **[AI QR Code Generator](https://github.com/Prekshakhs/ai-qr-generator)** | Customisable QR codes with colours, logo embedding, and PNG/SVG export | JavaScript · Canvas API | |
 | **[Weather App](https://github.com/Prekshakhs/dynamic-weather-app)** | Responsive weather app with real-time city data and input validation | JavaScript · OpenWeatherMap API | |
-| **[Image Caption Generator](https://github.com/Prekshakhs/Image-caption)** | Generates captions for images with a CNN encoder and LSTM decoder, trained on Flickr8k | Python · TensorFlow · Streamlit | |
 | **[Portfolio](https://github.com/Prekshakhs/portfolio)** | My personal portfolio site | HTML · CSS · JavaScript | [Open](https://prekshak-portfolio.vercel.app/) |
 
 </details>
