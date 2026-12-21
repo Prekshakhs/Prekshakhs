@@ -70,8 +70,8 @@ A tourism platform for Chikkamagaluru: stays, guides, experiences, food and tran
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prekshakhs&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prekshakhs&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prekshakhs&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prekshakhs&layout=compact&theme=transparent&hide_border=true&langs_count=6&hide=jupyter%20notebook" alt="Top languages" />
 </p>
 <p align="center">
   <picture>
