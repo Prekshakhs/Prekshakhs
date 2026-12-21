@@ -12,7 +12,7 @@ I build responsive, user-focused web applications, from Figma designs to deploye
 
 ## Experience
 
-**Full-Stack Web Development Intern**, Prinston Smart Engineers (Feb 2026 – May 2026)
+**Full-Stack Web Development Intern**, Prinston Smart Engineers (Feb 2026 – May 2026)<br>
 Built and deployed full-stack web applications for real project briefs, using React, JavaScript, HTML/CSS and REST APIs.
 
 ## Featured projects
@@ -27,9 +27,9 @@ Built and deployed full-stack web applications for real project briefs, using Re
 
 ## Tech stack
 
-**Languages:** JavaScript (ES6+), TypeScript, Java, Python, SQL, HTML5, CSS3
-**Frontend:** React, Next.js, Tailwind CSS, Bootstrap
-**Backend & data:** Node.js, Express, MongoDB, MySQL, REST APIs
+**Languages:** JavaScript (ES6+), TypeScript, Java, Python, SQL, HTML5, CSS3<br>
+**Frontend:** React, Next.js, Tailwind CSS, Bootstrap<br>
+**Backend & data:** Node.js, Express, MongoDB, MySQL, REST APIs<br>
 **Tools:** Git, GitHub, VS Code, Vercel, Figma
 
 ## Certifications
