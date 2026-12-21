@@ -82,7 +82,7 @@ A tourism platform for Chikkamagaluru: stays, guides, experiences, food and tran
 ## Experience
 
 <details>
-<summary><b>Full-Stack Web Development Intern</b>, Prinston Smart Engineers (Feb 2026 – May 2026)</summary>
+<summary><b>Full-Stack Web Development Intern</b>, Prinston Smart Engineers (Jan 2026 – May 2026)</summary>
 <br />
 
 - Built and deployed full-stack web applications for real-world project briefs
