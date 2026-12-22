@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://prekshak-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/prekshak-h-s"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/prekshak-h-s-17b998262"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:prekshakhs@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://prekshak-portfolio.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-1F2937?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
 </p>
