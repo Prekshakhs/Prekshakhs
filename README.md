@@ -45,10 +45,10 @@ A tourism platform for Chikkamagaluru: stays, guides, experiences, food and tran
 <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
 
 <p>
-  <a href="https://github.com/Prekshakhs/buildmart"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Prekshakhs&repo=buildmart&theme=transparent&hide_border=true&description_lines_count=2" alt="BuildMart" /></a>
-  <a href="https://github.com/Prekshakhs/Brain-Stroke-Detection"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Prekshakhs&repo=Brain-Stroke-Detection&theme=transparent&hide_border=true&description_lines_count=2" alt="Brain Stroke Detection" /></a>
-  <a href="https://github.com/Prekshakhs/web-Designes"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Prekshakhs&repo=web-Designes&theme=transparent&hide_border=true&description_lines_count=2" alt="Web Designs" /></a>
-  <a href="https://github.com/Prekshakhs/ai-qr-generator"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Prekshakhs&repo=ai-qr-generator&theme=transparent&hide_border=true&description_lines_count=2" alt="AI QR Code Generator" /></a>
+  <a href="https://github.com/Prekshakhs/buildmart"><img width="49%" src="assets/buildmart.svg" alt="BuildMart" /></a>
+  <a href="https://github.com/Prekshakhs/Brain-Stroke-Detection"><img width="49%" src="assets/brain-stroke-detection.svg" alt="Brain Stroke Detection" /></a>
+  <a href="https://github.com/Prekshakhs/web-Designes"><img width="49%" src="assets/web-designs.svg" alt="Web Designs" /></a>
+  <a href="https://github.com/Prekshakhs/ai-qr-generator"><img width="49%" src="assets/ai-qr-generator.svg" alt="AI QR Code Generator" /></a>
 </p>
 
 <details>
@@ -69,8 +69,7 @@ A tourism platform for Chikkamagaluru: stays, guides, experiences, food and tran
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prekshakhs&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prekshakhs&layout=compact&theme=transparent&hide_border=true&langs_count=6&hide=jupyter%20notebook" alt="Top languages" />
+  <img width="500" src="assets/top-languages.svg" alt="Top languages" />
 </p>
 <p align="center">
   <picture>

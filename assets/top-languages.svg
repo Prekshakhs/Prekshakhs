@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="150" viewBox="0 0 500 150" role="img" aria-label="Most used languages: HTML 50.3%, JavaScript 29.8%, Python 10.9%, TypeScript 7.3%, CSS 1.7%" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="498" height="148" rx="12" fill="#0f2027" stroke="#2c5364" stroke-width="2"/>
+<text x="24" y="40" font-size="20" font-weight="600" fill="#79c0ff">Most used languages</text>
+<clipPath id="r"><rect x="24" y="58" width="452" height="12" rx="6"/></clipPath>
+<g clip-path="url(#r)"><rect x="24.0" y="58" width="227.9" height="12" fill="#e34c26"/><rect x="251.4" y="58" width="135.2" height="12" fill="#f1e05a"/><rect x="386.1" y="58" width="49.8" height="12" fill="#3572a5"/><rect x="435.3" y="58" width="33.5" height="12" fill="#3178c6"/><rect x="468.3" y="58" width="8.2" height="12" fill="#a371f7"/></g>
+<circle cx="30" cy="98" r="6" fill="#e34c26"/><text x="43" y="103" font-size="14" fill="#dbe7ee">HTML 50.3%</text>
+<circle cx="186" cy="98" r="6" fill="#f1e05a"/><text x="199" y="103" font-size="14" fill="#dbe7ee">JavaScript 29.8%</text>
+<circle cx="342" cy="98" r="6" fill="#3572a5"/><text x="355" y="103" font-size="14" fill="#dbe7ee">Python 10.9%</text>
+<circle cx="30" cy="126" r="6" fill="#3178c6"/><text x="43" y="131" font-size="14" fill="#dbe7ee">TypeScript 7.3%</text>
+<circle cx="186" cy="126" r="6" fill="#a371f7"/><text x="199" y="131" font-size="14" fill="#dbe7ee">CSS 1.7%</text>
+
+</svg>
